@@ -1,6 +1,6 @@
 # Installing this is super easy! Just follow the steps below:
 
-- Install [https://tracesof.net/uebersicht/](Übersicht)
+- Install [Übersicht](https://tracesof.net/uebersicht/)
 - Download the DoomsDayCounter.widget.zip file.
 - Move the file to ~/Library/Application Support/Übersicht/widgets.
 - Unzip the file.
